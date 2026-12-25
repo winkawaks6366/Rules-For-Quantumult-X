@@ -1,0 +1,13 @@
+# NewMobileLife | Quantumult X | 2026-12-25
+# Global exact hosts. Other apps and sites using these hosts are affected.
+# Homepage and mobile article HTML: AnyMind /js/241/ats.js, AdSense, Amazon OneJS
+HOST,anymind360.com,reject
+HOST,pagead2.googlesyndication.com,reject
+HOST,z-na.amazon-adsystem.com,reject
+
+# AnyMind 241: Google Publisher Tag and native ad creatives
+HOST,securepubads.g.doubleclick.net,reject
+HOST,creative.cdn.apm.any-digital.com,reject
+
+# Google mobile ad endpoint candidate. No device traffic capture.
+HOST,googleads.g.doubleclick.net,reject
