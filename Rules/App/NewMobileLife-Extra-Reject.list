@@ -1,0 +1,10 @@
+# Optional | Hosts referenced in AnyMind 241 code, not confirmed live requests.
+# Global rules. May affect ads, rewarded video or playback on other services.
+HOST,c.amazon-adsystem.com,reject
+HOST,ads.pubmatic.com,reject
+HOST,prebid-server.pbstck.com,reject
+HOST,prebid.adnxs.com,reject
+HOST,www18.smartadserver.com,reject
+HOST,ced.sascdn.com,reject
+HOST,cdn.taboola.com,reject
+HOST,imasdk.googleapis.com,reject
